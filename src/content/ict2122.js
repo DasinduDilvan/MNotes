@@ -318,31 +318,7 @@ gatesAccount = new BankAccount();</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Introduction to Object-Oriented Programming',
-    subTopics: [
-      'Course Overview: Outline, Plan, Eligibility and Evaluation Criteria',
-      'What is Programming?',
-      'Programming vs Development vs Engineering',
-      'What is Object-Oriented Programming?',
-      'Fundamentals of Object Orientation',
-      'Why Object Orientation: Modularity, Information-hiding, Code re-use, Pluggability',
-      'Understanding Classes and Objects',
-      'A Real-World Scenario: The Bank Account System',
-      'The Procedural Approach vs The Object-Oriented Approach',
-      'Objects and Classes',
-      'Objects as Instances of Classes',
-      'What Is a Class?',
-      'What Is an Object?',
-      'Class vs Object',
-      'Characteristics of Objects: State, Behavior, Identity',
-      'Instance',
-      'Instantiation',
-      'How to Identify Objects When Designing a Program',
-      'Alan Kay\'s Five Rules of Object-Oriented Programming',
-      'Advantages of OOP',
-      'Tools: IntelliJ IDEA',
-    ],
-    definitions: [
+    topic: 'Introduction to Object-Oriented Programming',    definitions: [
       { term: 'Object-Oriented Programming (OOP)', meaning: 'A programming paradigm that wraps data and the behavior related to that data into bundles called objects, built from blueprints called classes.' },
       { term: 'Class', meaning: 'A blueprint from which individual objects are created; visible in source code and not duplicated for each object.' },
       { term: 'Object', meaning: 'An instance of a class; has its own copy of data, occupies memory, and is active while a program runs.' },
@@ -794,22 +770,7 @@ public class TestEmployee
     </ul>
   `,
   summary: {
-    topic: 'Classes and Objects in Java (OOP Fundamentals)',
-    subTopics: [
-      'Object-Oriented Programming Core Concepts',
-      'Understanding Objects: State, Behavior, Identity, Type',
-      'Life Cycle of an Object',
-      'What Is a Class? Declaring a Class',
-      'Body of a Class: Fields, Initializers, Constructors, Methods',
-      'Class Naming Convention and File Rules',
-      'Understanding Fields',
-      'Understanding Methods and Method Signatures',
-      'Java Access Modifiers',
-      'Creating Objects: Declaration, Instantiation, Initialization',
-      'Initializing Objects: By Reference, By Method, By Constructor',
-      'Understanding Constructors: Default and Parameterized',
-    ],
-    definitions: [
+    topic: 'Classes and Objects in Java (OOP Fundamentals)',    definitions: [
       { term: 'Object', meaning: 'An instance of a class.' },
       { term: 'Class', meaning: 'A blueprint of an object; defines the shape and structure of objects.' },
       { term: 'State', meaning: 'Represents the data held by an object.' },
@@ -1181,23 +1142,7 @@ different package                              No                 No            
     </ul>
   `,
   summary: {
-    topic: 'Classes and Objects - Part 02: this Keyword, Constructor Chaining, Anonymous Objects, Garbage Collection & Statics',
-    subTopics: [
-      'JAVA - this Keyword',
-      'JAVA - Constructor Chaining',
-      'JAVA - Initializer (Initializer Block)',
-      'JAVA - Anonymous Objects',
-      'How Can an Object Be Unreferenced?',
-      'JAVA - Garbage Collection',
-      'JAVA - Working with Statics',
-      'Static Fields',
-      'Static Methods',
-      'What Can Call What? - Static vs. Instance Calls',
-      'Static Initializers',
-      'Preventing Instantiating a Class',
-      'Summary of Access Modifiers',
-    ],
-    definitions: [
+    topic: 'Classes and Objects - Part 02: this Keyword, Constructor Chaining, Anonymous Objects, Garbage Collection & Statics',    definitions: [
       { term: 'this', meaning: 'A reference every object has to itself, used inside a constructor or method to refer to the current object instance.' },
       { term: 'Constructor Chaining', meaning: 'The ability to call one constructor from inside another - within the same class using this(), or to another class using super().' },
       { term: 'Initializer Block', meaning: 'A block of code placed outside any method or constructor that runs whenever an instance of the class is created, before any constructor runs.' },
@@ -1819,30 +1764,7 @@ v instanceof Car        // false</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Inheritance in Java',
-    subTopics: [
-      'Object-Oriented Concepts',
-      'Classes and Objects',
-      'What is Inheritance?',
-      'Example: Animal Classification',
-      'Creating Subclasses',
-      'Behavior of Java Access Modifiers',
-      'Types of Inheritance in Java',
-      'Single Inheritance',
-      'Multilevel Inheritance',
-      'Hierarchical Inheritance',
-      'Hybrid Inheritance',
-      'Multiple Inheritance and the Diamond Problem',
-      'Overriding Methods (Instance Methods)',
-      'Hiding Methods (Static Methods)',
-      'Hiding Fields',
-      'Usage of this and super in Subclasses',
-      'Constructors in Subclasses',
-      'Usage of the final Keyword',
-      'Casting Objects',
-      "Determining an Object's Type (instanceof)",
-    ],
-    definitions: [
+    topic: 'Inheritance in Java',    definitions: [
       { term: 'Class', meaning: 'A blueprint (like a cookie cutter) that defines the shape and structure of objects.' },
       { term: 'Object', meaning: 'An instance of a class, created from that class blueprint.' },
       { term: 'Inheritance', meaning: 'When one class (subclass) acquires the properties and behaviors of another class (superclass).' },
@@ -2240,20 +2162,7 @@ v.color        // ??
     </ul>
   `,
   summary: {
-    topic: 'Polymorphism in Java: Method Overloading and Method Overriding',
-    subTopics: [
-      'Recap of Inheritance Concepts',
-      'Object Oriented Concepts Overview',
-      'What is Polymorphism?',
-      'Types of Polymorphism in Java (Static vs Dynamic)',
-      'Method Overloading',
-      'Ways to Overload a Method',
-      'Method Overriding',
-      'Dynamic Binding (Late Binding)',
-      'Static Binding (Early Binding)',
-      'Summary of Polymorphism Concepts',
-    ],
-    definitions: [
+    topic: 'Polymorphism in Java: Method Overloading and Method Overriding',    definitions: [
       { term: 'Polymorphism', meaning: 'The ability of an action or method to do different things based on the object it is acting upon. The word means having multiple forms of the same thing.' },
       { term: 'Method Overloading', meaning: 'A technique in Java for creating multiple methods with the same name in the same class, as long as they have different parameter lists.' },
       { term: 'Method Overriding', meaning: 'When an instance method in a subclass has the same signature and return type as a method in its superclass, replacing the superclass version.' },
@@ -2496,18 +2405,7 @@ public class Honda extends Bike {
     </ul>
   `,
   summary: {
-    topic: 'Abstraction in Java',
-    subTopics: [
-      'Recap of Polymorphism Concepts',
-      'Object Oriented Concepts Overview',
-      'What is Abstraction?',
-      'Abstraction in Java',
-      'Abstract Methods',
-      'Abstract Classes',
-      'Abstract Class Rules and Hands-On Examples',
-      'Summary of Abstraction Concepts',
-    ],
-    definitions: [
+    topic: 'Abstraction in Java',    definitions: [
       { term: 'Abstraction', meaning: 'The technique of extracting only the necessary, essential details of a real-world entity while hiding away everything that is not relevant to the problem at hand.' },
       { term: 'Abstraction in Java', meaning: 'A mechanism that reduces the complexity of a system by hiding its implementation details, so the user only sees what is necessary to perform a task.' },
       { term: 'Abstract Method', meaning: 'A method that is declared with the abstract keyword and has no body or implementation. It must be overridden by any concrete subclass.' },
@@ -2739,18 +2637,7 @@ public class Honda extends Bike {
     </ul>
   `,
   summary: {
-    topic: 'Encapsulation in Java, and Abstraction vs Encapsulation',
-    subTopics: [
-      'Recap of Abstraction Concepts',
-      'Object Oriented Concepts Overview',
-      'What is Encapsulation?',
-      'Encapsulation - Private Fields and Public Methods',
-      'Accessor (Getter) and Mutator (Setter) Methods',
-      'Encapsulation Hands-On (SalesPerson Example)',
-      'Advantages of Encapsulation',
-      'Abstraction vs Encapsulation',
-    ],
-    definitions: [
+    topic: 'Encapsulation in Java, and Abstraction vs Encapsulation',    definitions: [
       { term: 'Encapsulation', meaning: 'The process of wrapping code (methods) and data (fields) together into a single unit, typically by making fields private and exposing them through public methods.' },
       { term: 'Data Hiding', meaning: 'Another name for encapsulation, referring to the fact that private fields cannot be accessed directly from outside their class.' },
       { term: 'Accessor Method (Getter)', meaning: 'A public method that allows a private field to be viewed or read from outside the class.' },
@@ -3374,33 +3261,7 @@ TapePlayer - - - - implements - -> Recorder</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Interfaces in Java',
-    subTopics: [
-      'Introduction to Interfaces',
-      'Why Do We Need Interfaces?',
-      'What Can an Interface Contain?',
-      'Why Use Interfaces?',
-      'Interface Syntax',
-      'Interface: Hands-On',
-      'Interface Declaration',
-      'Interface Example',
-      'Interface vs Abstract Class',
-      'Interface: Strict Rules',
-      'Implementing Interfaces',
-      'Adding Fields to an Interface',
-      'Extending Interfaces (Interface Inheritance)',
-      'Using an Interface as a Type',
-      'Using Interfaces for Callbacks',
-      'Inherent Limitation of Interfaces',
-      'Using default Methods',
-      'Using static Methods',
-      'Abstract Class vs Interface',
-      'Key Things to Remember',
-      'Multiple Inheritance in Java',
-      'UML: Interface Representation',
-      'Summary',
-    ],
-    definitions: [
+    topic: 'Interfaces in Java',    definitions: [
       { term: 'Interface', meaning: 'A reference type that works as a contract. It contains constants and method signatures, and can also have default and static methods (Java 8 and above).' },
       { term: 'Contract', meaning: 'An agreement that spells out how different parts of software interact, so each group can write code without knowing how the other group code is written.' },
       { term: 'implements', meaning: 'The keyword a class uses to implement an interface by providing code for every method of that interface.' },
@@ -4101,34 +3962,7 @@ public class BankDemo {
     </ul>
   `,
   summary: {
-    topic: 'Introduction to Java Exceptions',
-    subTopics: [
-      'Program Failures',
-      'Handling Exceptions: A Short History',
-      'The Role of Exceptions in Java',
-      'What is an Exception?',
-      'Reasons for Exceptions',
-      'When Can an Exception Occur?',
-      'What is Exception Handling?',
-      'Types of Exceptions',
-      'Checked Exception',
-      'Unchecked Exception',
-      'Error',
-      'Exception Hierarchy',
-      'Most Common Built-in Exceptions',
-      'Important Methods of the Throwable Class',
-      'Flow Control of a Program Under Exceptions',
-      'Handling Exceptions Using a try Statement',
-      'Using Multiple catch Blocks',
-      'Nested try/catch Blocks',
-      'Using the finally Block',
-      'Swallowing Exceptions',
-      'Java throw and throws Keywords',
-      'Difference Between throw and throws',
-      'Declaring Your Own Exceptions',
-      'Advantages of Exceptions',
-    ],
-    definitions: [
+    topic: 'Introduction to Java Exceptions',    definitions: [
       { term: 'Exception', meaning: 'An event that occurs during the execution of a program and disrupts the normal flow of its instructions.' },
       { term: 'Exception Handling', meaning: 'A mechanism to handle runtime errors so that the flow of the program does not break.' },
       { term: 'Checked Exception', meaning: 'An exception the compiler checks at compile time. It must be handled or declared. It is a subclass of Exception but not of RuntimeException.' },
@@ -4600,18 +4434,7 @@ No of characters : &lt;amount&gt;</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Introduction to File Handling in Java using Character Streams and Binary Streams',
-    subTopics: [
-      'Recap — Exceptions',
-      'Getting to Know About Streams',
-      'Java I/O Streams',
-      'Character Streams — Reading',
-      'Character Streams — Writing',
-      'Binary Streams — Reading',
-      'Binary Streams — Writing',
-      'Stream Chains at a Glance',
-    ],
-    definitions: [
+    topic: 'Introduction to File Handling in Java using Character Streams and Binary Streams',    definitions: [
       { term: 'Stream', meaning: 'A flow of characters to and from a program. It has no idea of the structure or meaning of the data.' },
       { term: 'Character Stream', meaning: 'A stream that reads and writes text characters that represent strings. It connects to a text file.' },
       { term: 'Binary Stream', meaning: 'A stream that reads and writes individual bytes that represent primitive data types. It connects to a binary file.' },
@@ -5246,23 +5069,7 @@ con.close()</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Introduction to Java Database Connectivity (JDBC)',
-    subTopics: [
-      'Recap — File Handling',
-      'What is an API?',
-      'JDBC Introduction and Why JDBC',
-      'JDBC Architecture Components',
-      'JDBC Architecture',
-      'Common JDBC Components',
-      'JDBC Drivers',
-      'MySQL Connector/J',
-      'Basic Steps to Use a Database in Java',
-      'Prepared Statements',
-      'ResultSet and ResultSet Methods',
-      'Handling Errors with Exceptions',
-      'Connect to a MySQL Database — Example',
-    ],
-    definitions: [
+    topic: 'Introduction to Java Database Connectivity (JDBC)',    definitions: [
       { term: 'API', meaning: 'Application Programming Interface. A description of classes and interfaces that software programs can follow to communicate with each other.' },
       { term: 'Java SE API', meaning: 'The class library that defines the core Java platform for general-purpose computing. Its modules have names starting with java.' },
       { term: 'JDBC', meaning: 'Java Database Connectivity. A standard Java API for database-independent connectivity between Java and a wide range of databases.' },
@@ -5697,24 +5504,7 @@ t.start();  // New thread created</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Introduction to Threads and Multithreading in Java',
-    subTopics: [
-      'Recap — Database Connectivity',
-      'What is a Thread?',
-      'Why Do We Need Threads?',
-      'Key Characteristics of Threads',
-      'Process vs Thread',
-      'Multithreading',
-      'Multitasking vs Multithreading',
-      'Thread Creation in Java',
-      '1st Method: Extend the Thread Class',
-      '2nd Method: Implement the Runnable Interface',
-      'Extends Thread Class vs Implements Runnable Interface',
-      'Life Cycle of a Thread (Thread States)',
-      'run() vs start()',
-      'The Problem with Threads',
-    ],
-    definitions: [
+    topic: 'Introduction to Threads and Multithreading in Java',    definitions: [
       { term: 'Thread', meaning: 'A single path of execution within a program. A program can have multiple threads.' },
       { term: 'Process', meaning: 'A running program that has its own memory. One process can have multiple threads.' },
       { term: 'Multithreading', meaning: 'Having multiple threads in one program so that several tasks can be done at once.' },
@@ -6173,31 +5963,7 @@ TG/004      Debian    A     B     A</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Introduction to Design Patterns and the Singleton Pattern',
-    subTopics: [
-      'Recap – Java Threads',
-      'What We Discuss Today',
-      'Introduction to Design Patterns',
-      'Why Use Design Patterns?',
-      'What Does a Design Pattern Capture?',
-      'History of Design Patterns',
-      'Gang of Four (GoF)',
-      'Design Pattern Space',
-      'Two Criteria for Classifying Patterns',
-      'Creational, Structural and Behavioral Patterns',
-      'The Design Pattern Table',
-      'Think About It: Many Database Connections',
-      'Singleton Design Pattern',
-      'What is Singleton?',
-      'Singleton Structure and Real-World Examples',
-      'The Two Problems Singleton Solves',
-      'How to Implement Singleton',
-      'Advantages and Disadvantages of Singleton',
-      'Singleton Design Pattern – Example',
-      'Hands On',
-      'Why Should We Learn Design Patterns?',
-    ],
-    definitions: [
+    topic: 'Introduction to Design Patterns and the Singleton Pattern',    definitions: [
       { term: 'Design Pattern', meaning: 'A proven, reusable solution to a problem that occurs again and again in software design.' },
       { term: 'Gang of Four (GoF)', meaning: 'The four authors (Gamma, Helm, Johnson and Vlissides) of the book Design Patterns: Elements of Reusable Object-Oriented Software.' },
       { term: 'Purpose', meaning: 'What a pattern does. It can be creational, structural or behavioral.' },
@@ -6679,28 +6445,7 @@ Next Task: Task 2</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Introduction to Java Generics and the Java Collections Framework',
-    subTopics: [
-      'Recap – Introduction to Design Patterns',
-      'What We Discuss Today',
-      'What are Generics in Java?',
-      'Before and After Generics',
-      'Example Without Generics',
-      'Example With Generics',
-      'Generic Classes',
-      'Generic Methods',
-      'Why Use Generics?',
-      'Java Collections Framework (JCF)',
-      'Why Use Java Collections?',
-      'Main Interfaces in JCF',
-      'List (Ordered Collection)',
-      'Set (Unique Collection)',
-      'Map (Key-Value Pair)',
-      'Queue (First-In-First-Out)',
-      'Real-Life Use Cases',
-      'To Explore: Bounded Generics, Collections and Arrays Utility Classes',
-    ],
-    definitions: [
+    topic: 'Introduction to Java Generics and the Java Collections Framework',    definitions: [
       { term: 'Generics', meaning: 'A Java feature that lets one class, interface or method work with different data types while keeping type safety.' },
       { term: 'Type Safety', meaning: 'The compiler checks that only the correct type of data is used, so type errors are caught at compile time instead of at runtime.' },
       { term: 'Type Casting', meaning: 'Converting an object from one type to another, for example (String) list.get(1). It is required without generics and not needed with generics.' },

@@ -245,25 +245,7 @@ Consumer-to-Administration    | All electronic transactions between            |
     </div>
   `,
   summary: {
-    topic: 'Introduction to E-Business and E-Commerce',
-    subTopics: [
-      'Course Overview',
-      'Aim of the Module',
-      'Course Content',
-      'Practical Work',
-      'Evaluation Criteria',
-      'References',
-      'Objectives of This Lesson',
-      'What is E-Business and E-Commerce?',
-      'E-Business vs E-Commerce',
-      'Objectives of E-Commerce',
-      'Categories of E-Commerce',
-      'Evolution of E-Business',
-      'Advantages of E-Commerce',
-      'Disadvantages of E-Commerce',
-      'SWOT Analysis',
-    ],
-    definitions: [
+    topic: 'Introduction to E-Business and E-Commerce',    definitions: [
       { term: 'Electronic Business (E-Business)', meaning: 'Doing business electronically by completing business processes over open networks, using information instead of physical business processes.' },
       { term: 'Electronic Commerce (E-Commerce)', meaning: 'The buying and selling of goods and services over an electronic network, primarily the internet.' },
       { term: 'Electronic Data Interchange (EDI)', meaning: 'A 1975 technology that let computers exchange business invoices and orders securely between businesses.' },
@@ -499,20 +481,7 @@ Improved Recommendations</code></pre>
     </div>
   `,
   summary: {
-    topic: 'E-Business Models and Digital Value Creation',
-    subTopics: [
-      'Objectives',
-      'What is a Business Model?',
-      'What is a Digital Business Model?',
-      'Traditional vs Digital Business Models',
-      'What is an E-Business Model?',
-      'Categories of E-Business Models',
-      'Digital Business Models (Platform, Subscription, Freemium, On-Demand, Marketplace)',
-      'Digital Value Creation',
-      'What is a Digital Value Chain?',
-      'Network Effect',
-    ],
-    definitions: [
+    topic: 'E-Business Models and Digital Value Creation',    definitions: [
       { term: 'Business Model', meaning: "A company's core strategy for how it creates, delivers, and captures value - covering what is sold, target customers, reach, and how it profits." },
       { term: 'Digital Business Model', meaning: 'A business model that uses digital technologies to create, deliver, and/or capture value.' },
       { term: 'E-Business Model', meaning: 'A description of how an organization uses electronic networks and digital technologies to conduct business activities and create value.' },
@@ -844,30 +813,7 @@ E-commerce use   | Not suitable for sensitive data      | Essential for e-commer
     </ol>
   `,
   summary: {
-    topic: 'E-Commerce Infrastructure and Technologies',
-    subTopics: [
-      'Internet Technologies That Power E-Commerce',
-      'How a Transaction Flows Through These Layers',
-      'Domain Name System (DNS)',
-      'TCP/IP: The Foundation of Internet Communication',
-      'HTTP vs HTTPS',
-      'Client-Side vs Server-Side Processing',
-      'Web Browsers and Web Technologies',
-      'Web Application Architecture',
-      'Caching and Content Delivery Networks (CDNs)',
-      'Web Servers and Hosting Options',
-      'Static vs Dynamic Web Content',
-      'Web Hosting Options',
-      'Cloud Hosting for E-Commerce',
-      'Scalability, Availability, and Performance',
-      'Web APIs and Third-Party Integrations',
-      'Payment Gateway Integration',
-      'Logistics and Delivery APIs',
-      'Authentication and Identity APIs',
-      'Mobile Commerce (M-Commerce)',
-      'Mobile Commerce Technologies',
-    ],
-    definitions: [
+    topic: 'E-Commerce Infrastructure and Technologies',    definitions: [
       { term: 'DNS (Domain Name System)', meaning: 'Translates human-readable domain names into the IP addresses used by network devices.' },
       { term: 'TCP (Transmission Control Protocol)', meaning: 'Responsible for reliable delivery of data by dividing it into segments and ensuring they arrive correctly and in order.' },
       { term: 'IP (Internet Protocol)', meaning: 'Responsible for addressing and routing data using IP addresses assigned to every device on the network.' },
@@ -1179,26 +1125,7 @@ Breadcrumb: Home > Electronics > Laptops > Gaming Laptops
     </div>
   `,
   summary: {
-    topic: 'Designing & Developing E-Commerce Websites',
-    subTopics: [
-      'What Is an E-Commerce Website?',
-      'Front-End: Customer-Facing Functions',
-      'Back-End: Administrative & System Functions',
-      'Payment Processing & Security',
-      'UX vs UI in E-Commerce',
-      'Core Design Principles',
-      'Visual Design Elements',
-      'Building Trust & Reducing Friction',
-      'Structuring Content',
-      'Navigation Design Patterns',
-      'Listing & Detail Page Design',
-      'Search Features - Making Products Findable',
-      'Filtering & Sorting - Faceted Navigation',
-      'Core Concepts (Responsive Design)',
-      'The Mobile-First Approach',
-      'Comparison - Desktop vs. Mobile Layout',
-    ],
-    definitions: [
+    topic: 'Designing & Developing E-Commerce Websites',    definitions: [
       { term: 'E-Commerce Website', meaning: 'A digital platform that lets a business showcase, sell and manage products or services online, covering the full customer journey from discovery to payment and delivery.' },
       { term: 'Information Architecture (IA)', meaning: 'The practice of organising, structuring and labelling content so it is findable and usable.' },
       { term: 'UX (User Experience)', meaning: 'How easily and confidently a customer can complete a task on a website.' },
@@ -1517,29 +1444,7 @@ Merchant address</code></pre>
     </div>
   `,
   summary: {
-    topic: 'E-Commerce Payment Systems: payment methods, gateways, cryptocurrency, and payment security and trust',
-    subTopics: [
-      'Learning Objectives',
-      'What Is an E-Commerce Payment System?',
-      'Main Participants',
-      'Digital Payment Methods',
-      'Cards',
-      'Credit Cards',
-      'Debit Cards',
-      'Mobile Wallets',
-      'QR-Based Payments',
-      'Bank Transfers',
-      'Payment Gateways',
-      'Typical Integration Approaches',
-      'Important Gateway Concepts',
-      'Payment Gateway Architecture',
-      'Typical Payment Transaction Flow',
-      'Design Considerations for Gateway Integration',
-      'Cryptocurrency and Blockchain-Based Payments',
-      'Factors Affecting Payment Security and Trust',
-      'Comparing Payment Methods',
-    ],
-    definitions: [
+    topic: 'E-Commerce Payment Systems: payment methods, gateways, cryptocurrency, and payment security and trust',    definitions: [
       { term: 'Payment System', meaning: 'A system that allows value to move from a customer to a merchant after an online purchase.' },
       { term: 'Payment Gateway', meaning: 'A service that securely connects an e-commerce application with payment-processing infrastructure.' },
       { term: 'Issuer', meaning: 'The customer bank that checks funds or credit and approves or declines a transaction.' },
@@ -1755,18 +1660,7 @@ content: `
 
 `,
 summary: {
-topic: 'E-Commerce Platforms and Tools: Open-Source, SaaS and Custom-Built solutions',
-subTopics: [
-'Learning Objectives',
-'Open-Source E-Commerce Platforms',
-'SaaS E-Commerce Platforms',
-'Custom-Developed E-Commerce Solutions',
-'Comparing the Three Approaches',
-'Selecting the Right Platform',
-'Summary and Key Takeaways',
-'Sample Questions',
-],
-definitions: [
+topic: 'E-Commerce Platforms and Tools: Open-Source, SaaS and Custom-Built solutions',definitions: [
 { term: 'E-Commerce Platform', meaning: 'The software foundation on which an online store is built and run.' },
 { term: 'Open-Source Platform', meaning: 'A platform with free, publicly available source code that a business can download, host and customize itself.' },
 { term: 'SaaS (Software-as-a-Service)', meaning: 'A platform fully hosted and managed by a third-party provider on a subscription basis.' },
@@ -2171,27 +2065,7 @@ and future campaigns; analytics measures performance   |</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'Digital Marketing for E-Business: SEO, SEM, Social Media, Affiliate and Influencer Marketing, Personalization, Engagement and CRM',
-    subTopics: [
-      'Digital Marketing in an E-Business Context',
-      'Search Engine Optimization (SEO)',
-      'SEO Process',
-      'Search Engine Marketing (SEM)',
-      'SEO vs SEM',
-      'Social Media Marketing Fundamentals',
-      'Social Media Marketing Cycle',
-      'Affiliate Marketing',
-      'Influencer Marketing',
-      'Affiliate vs Influencer Marketing',
-      'Personalization in E-Business',
-      'Customer Engagement Strategies',
-      'CRM in E-Business',
-      'CRM and the Customer Lifecycle',
-      'Responsible Use of Customer Data',
-      'Integrated Digital Marketing Example',
-      'Key Performance Indicators (KPIs)',
-    ],
-    definitions: [
+    topic: 'Digital Marketing for E-Business: SEO, SEM, Social Media, Affiliate and Influencer Marketing, Personalization, Engagement and CRM',    definitions: [
       { term: 'Digital Marketing', meaning: 'Using online channels, data and technology to attract, engage, convert and retain customers.' },
       { term: 'SEO', meaning: 'Search Engine Optimization. Improving the visibility of web pages in unpaid (organic) search results.' },
       { term: 'On-page SEO', meaning: 'Useful content, search intent, titles, headings, internal links, descriptive URLs and image information.' },
@@ -2616,26 +2490,7 @@ Click-and-collect    | Lower last-mile cost | Customer picks up | Customers near
     </ul>
   `,
   summary: {
-    topic: 'Logistics, Fulfilment and Supply Chain in E-Business',
-    subTopics: [
-      'Supply Chain in E-Business',
-      'Purchasing, Logistics and Support Activities',
-      'Direct vs Indirect Materials Purchasing',
-      'Supply Chain Management (Tier 1, 2 and 3 Suppliers, Supply Alliances)',
-      'Internet Technologies and the Supply Chain',
-      'Building and Maintaining Trust in the Supply Chain',
-      'Logistic Activities',
-      'The Order Fulfilment Process',
-      'Order Fulfilment Models',
-      'Inventory Management Systems',
-      'Inventory Management Techniques',
-      'Inventory and Warehouse Technologies',
-      'Delivery Systems in E-Business',
-      'Delivery Tracking Technologies',
-      'End-to-End Logistics and Delivery Flow',
-      'Key Challenges and Best Practices',
-    ],
-    definitions: [
+    topic: 'Logistics, Fulfilment and Supply Chain in E-Business',    definitions: [
       { term: 'Supply Chain', meaning: 'A network between a company and its suppliers to produce and distribute a product, covering every step needed to get it to the customer.' },
       { term: 'Logistics', meaning: 'The overall process of managing how resources are acquired, stored and transported to their final destination.' },
       { term: 'Procurement', meaning: 'All purchasing activities, plus monitoring of all elements of purchase transactions.' },
@@ -3090,31 +2945,7 @@ PCI DSS              | Protecting payment / cardholder data</code></pre>
     </ul>
   `,
   summary: {
-    topic: 'E-Business Security and Legal Aspects: Threats, Safeguards, Frameworks and Compliance',
-    subTopics: [
-      'Why Security Matters in E-Business',
-      'The E-Commerce Attack Surface',
-      'Security Objectives: the CIA Triad',
-      'Common Security Risks',
-      'Phishing',
-      'DDoS',
-      'Fraud in E-Commerce',
-      'Other Important Threats',
-      'Client-Side Security Measures',
-      'Browser-Side Security in Web Design',
-      'Server-Side Security Measures',
-      'Client-Side vs Server-Side Comparison',
-      'Secure Checkout Architecture',
-      'Security Controls Across the Customer Journey',
-      'Cybersecurity Frameworks (NIST CSF 2.0, ISO/IEC 27001, PCI DSS)',
-      'Personal Data in an Online Store',
-      'Privacy and Data-Protection Principles',
-      'Sri Lankan Legal Context',
-      'Global Legal Context: GDPR',
-      'Privacy by Design',
-      'Legal Compliance Checklist',
-    ],
-    definitions: [
+    topic: 'E-Business Security and Legal Aspects: Threats, Safeguards, Frameworks and Compliance',    definitions: [
       { term: 'Attack Surface', meaning: 'All the connected components (touchpoints, applications, infrastructure, data) where an attacker could try to cause damage.' },
       { term: 'CIA Triad', meaning: 'The three core security objectives: Confidentiality, Integrity and Availability.' },
       { term: 'Confidentiality', meaning: 'Preventing unauthorized access to customer information and payment-related data.' },
@@ -3434,23 +3265,7 @@ content: `
 
 `,
 summary: {
-topic: 'Emerging Trends in E-Business: AI, Blockchain, Social/Live Commerce, AR and Cross-Border E-Commerce',
-subTopics: [
-'Learning Outcomes',
-'Why These Trends Matter',
-'AI in E-Commerce',
-'AI Recommendation Engines',
-'AI Chatbots and Conversational Commerce',
-'Blockchain in E-Business',
-'Smart Contracts',
-'Social Commerce',
-'Live Commerce',
-'Augmented Reality (AR) in Online Shopping',
-'Cross-Border E-Commerce',
-'Comparing the Emerging Trends',
-'Integrated E-Business Scenario',
-],
-definitions: [
+topic: 'Emerging Trends in E-Business: AI, Blockchain, Social/Live Commerce, AR and Cross-Border E-Commerce',definitions: [
 { term: 'Artificial Intelligence (AI)', meaning: 'Use of data and algorithms to support prediction, personalization, automation and natural-language interaction.' },
 { term: 'Recommendation Engine', meaning: 'A system that estimates which products are most relevant to a particular shopper or context.' },
 { term: 'Collaborative Filtering', meaning: 'A recommendation approach that suggests items based on the behavior of similar users.' },

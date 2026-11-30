@@ -796,42 +796,7 @@ One clear responsibility          Minimal unnecessary dependency</code></pre>
     </div>
   `,
   summary: {
-    topic: 'Object-Oriented Analysis and Design (OOAD): Basic Concepts',
-    subTopics: [
-      'Learning Objectives',
-      'System Development Life Cycle',
-      'What is Object Orientation?',
-      'Objects as Self-Contained Components',
-      'OOA, OOD and OOP',
-      'Traditional Development vs Object-Oriented Development',
-      'Why Object Orientation?',
-      'What is an Object?',
-      'Attributes',
-      'Methods',
-      'State and Behavior',
-      'Classes',
-      'Class vs Object',
-      'Instance',
-      'Message Passing',
-      'How Message Passing Works',
-      'Components of a Message',
-      'Client and Server Objects',
-      'Method Signature',
-      'Principles of Object Orientation',
-      'Abstraction',
-      'Encapsulation',
-      'Data Hiding',
-      'Advantages of Encapsulation',
-      'Encapsulation vs Abstraction',
-      'Inheritance',
-      'Why Use Inheritance?',
-      'Polymorphism',
-      'Cohesion and Coupling',
-      'Cohesion',
-      'Coupling',
-      'Cohesion vs Coupling',
-    ],
-    definitions: [
+    topic: 'Object-Oriented Analysis and Design (OOAD): Basic Concepts',    definitions: [
       { term: 'Object Orientation (OO)', meaning: 'A way of designing software as a collection of interacting objects, each holding its own data and behavior.' },
       { term: 'OOA (Object-Oriented Analysis)', meaning: 'Identifying the objects, concepts, classes, relationships, and requirements that exist in the problem domain.' },
       { term: 'OOD (Object-Oriented Design)', meaning: 'Designing software classes, attributes, methods, and object interactions that satisfy the requirements found in OOA.' },
@@ -1040,21 +1005,7 @@ p1 = p2; // "Alice" object is now unreachable → garbage</code></pre>
     </div>
   `,
   summary: {
-    topic: 'Object-Oriented Languages: Features and Limitations',
-    subTopics: [
-      'Learning Objectives',
-      'Introduction',
-      'Some Features of Object-Oriented Programming',
-      'Strong Typing',
-      'Static and Dynamic Typing',
-      'Garbage Collection',
-      'Types of Garbage Objects in Java',
-      'Standardized Class Libraries',
-      'Dynamic Loading',
-      'Limitations of Object Orientation',
-      'Applications Which Are Not Ideally Suited to OO Development',
-    ],
-    definitions: [
+    topic: 'Object-Oriented Languages: Features and Limitations',    definitions: [
       { term: 'Strong Typing', meaning: 'The degree of discipline a language enforces on the programmer when declaring variables; every data value and object must belong to an appropriate type for its context.' },
       { term: 'Static Typing', meaning: 'Variable types are checked at compile time, before the program runs.' },
       { term: 'Dynamic Typing', meaning: 'Variable types are checked at run time, while the program is executing.' },
@@ -1421,23 +1372,7 @@ Customer --> Track Delivery</pre>
     </ol>
   `,
   summary: {
-    topic: 'Modelling Concepts and the Unified Modeling Language (UML)',
-    subTopics: [
-      'What is a Model?',
-      'What is a Diagram?',
-      'A Worked Example: Model vs Diagram',
-      'Purpose of Diagrams',
-      'General Rules of Modeling',
-      'What is UML?',
-      'UML Basics',
-      'UML Diagram Types',
-      'Case Study 1 - University Library',
-      'Case Study 2 - Online Shopping',
-      'Case Study 3 - Hospital Appointment System',
-      'Case Study 4 - ATM System',
-      'Case Study 5 - Food Delivery System',
-    ],
-    definitions: [
+    topic: 'Modelling Concepts and the Unified Modeling Language (UML)',    definitions: [
       { term: 'Model', meaning: 'A simplified, abstract representation of a system that shows its important elements and relationships, without implementation detail.' },
       { term: 'Diagram', meaning: 'A particular view of a model; it shows only a selected part or aspect of the model, not the whole system.' },
       { term: 'UML (Unified Modeling Language)', meaning: 'A standard language for specifying, visualizing, constructing, and documenting software systems.' },
@@ -1987,38 +1922,7 @@ Fully Dressed     Detailed, structured description    Template</code></pre>
     </div>
   `,
   summary: {
-    topic: 'Use Case Modeling in Requirements Engineering',
-    subTopics: [
-      'What is Use Case Modeling?',
-      'Functional vs Non-Functional Requirements',
-      'What is a Use Case?',
-      'Use Case vs Scenario',
-      'Functional Requirement vs Use Case',
-      'Actor',
-      'Primary Actor',
-      'Supporting Actor',
-      'Offstage Actor',
-      'Actor Types in Practice',
-      'System Boundary',
-      'Actor-Goal List',
-      'How to Identify Actors',
-      'One Use Case for Each User Goal',
-      'Exception: CRUD',
-      'Naming a Use Case',
-      'Main Success Scenario',
-      'Alternate / Failure Scenarios (Extensions)',
-      'Use Case Formats',
-      'Brief Use Case Example',
-      'Casual Use Case Example',
-      'Fully Dressed Use Case',
-      'Preconditions',
-      'Postconditions',
-      'Stakeholders and Interests',
-      'Complete Example - Online Shopping',
-      'How to Solve a Use Case (7-Step Method)',
-      'Quick Comparison Table',
-    ],
-    definitions: [
+    topic: 'Use Case Modeling in Requirements Engineering',    definitions: [
       { term: 'Use Case Modeling', meaning: 'A requirements engineering technique for identifying and documenting the functional requirements of a system, from the user\u2019s point of view.' },
       { term: 'Functional Requirement', meaning: 'A statement of what the system should do (e.g., validate PIN, dispense cash).' },
       { term: 'Non-Functional Requirement', meaning: 'A constraint on how the system should operate or be built (e.g., respond within 3 seconds, use encryption).' },
@@ -2453,23 +2357,7 @@ content: `
 
 `,
 summary: {
-topic: 'Use Case Diagrams: actors, use cases, system boundary and relationships (UML)',
-subTopics: [
-'What is a Use Case Diagram?',
-'Main Components (Actor, Use Case, System Boundary, Relationship)',
-'Association',
-'How to Identify Actors and Use Cases',
-'<<include>> Relationship',
-'<<extend>> Relationship',
-'Generalization Relationship',
-'Relationship Summary',
-'Include vs Extend',
-'General Steps to Draw a Use Case Diagram',
-'Example: Online Banking System',
-'Case Studies: In Class',
-'Case Studies: Take Home',
-],
-definitions: [
+topic: 'Use Case Diagrams: actors, use cases, system boundary and relationships (UML)',definitions: [
 { term: 'Use Case Diagram', meaning: 'A UML diagram that shows who interacts with a system, what the system can do, and how actors and functions are related.' },
 { term: 'Actor', meaning: 'A person, system, device or other entity that interacts with the system. It represents a role, not a specific person.' },
 { term: 'Use Case', meaning: 'Something an actor wants the system to do, drawn as an oval with a short action name.' },
@@ -2855,24 +2743,7 @@ Swimlane ............ vertical or horizontal partition</code></pre>
 
 `,
 summary: {
-topic: 'Activity Diagrams in UML: notations, control flow, swimlanes, concurrency and object flow',
-subTopics: [
-'Introduction',
-'Elements of an Activity Diagram',
-'When to Use Activity Diagrams?',
-'Activity',
-'Actions',
-'Action Flow',
-'Starting and Stopping',
-'Decision and Merge Nodes',
-'Exercises 1 and 2',
-'Partitions (Swimlanes)',
-'Forks and Joins',
-'Object Flow',
-'Exercises 3, 4 and 5',
-'Quick Notation Summary',
-],
-definitions: [
+topic: 'Activity Diagrams in UML: notations, control flow, swimlanes, concurrency and object flow',definitions: [
 { term: 'Activity Diagram', meaning: 'A UML diagram, often called an OO flowchart, that models the flow of activities, decisions and control logic in a process.' },
 { term: 'Activity', meaning: 'A behavior made up of one or more actions, shown as a network of nodes connected by edges.' },
 { term: 'Action', meaning: 'The basic unit of behavior, drawn as a rounded rectangle. It is atomic, uninterruptible and instantaneous.' },
@@ -3296,31 +3167,7 @@ Team 2 ------------- 0..* Game (score, location) (plays in)</code></pre>
 
 `,
 summary: {
-topic: 'Class Diagrams: domain vs design models, finding classes, UML notations and relationships',
-subTopics: [
-'Domain Class Diagram vs Design Class Diagram',
-'From Analysis to Design',
-'Design Class Models',
-'Class Diagrams',
-'Finding Classes',
-'Noun–Verb Analysis (Steps 01–04)',
-'Hidden Classes',
-'CRC Analysis',
-'Class Diagram Notations',
-'Classes',
-'Visibility Modifiers',
-'Attributes and Operations',
-'Objects',
-'Association',
-'Directed Association',
-'Multiplicity',
-'Generalization',
-'Dependency',
-'Aggregation',
-'Composition',
-'Exercise - Hockey League',
-],
-definitions: [
+topic: 'Class Diagrams: domain vs design models, finding classes, UML notations and relationships',definitions: [
 { term: 'Domain Class Diagram', meaning: 'Models concepts in the problem domain. Usually shows only class names and relationships.' },
 { term: 'Design Class Diagram', meaning: 'Models the actual software design with attributes, operations, visibility and relationships.' },
 { term: 'Class Diagram', meaning: 'A static UML view showing the classes of a system, their attributes, operations and relationships.' },
@@ -3559,18 +3406,7 @@ atm:ATMSystem --9 [i = 3 AND isValid = false]: displayCardRetainedMessage()--> c
     </div>
   `,
   summary: {
-    topic: 'UML Communication Diagrams',
-    subTopics: [
-      'Purpose of Interaction Diagrams',
-      'Communication Diagram vs Sequence Diagram',
-      'What is a Communication Diagram?',
-      'Purpose of a Communication Diagram',
-      'Main Elements (Objects, Links, Messages, Sequence Numbers)',
-      'Message Numbering',
-      'Example: User Login System',
-      'Practice Activities (ATM, Online Shopping, Library, PIN Verification)',
-    ],
-    definitions: [
+    topic: 'UML Communication Diagrams',    definitions: [
       { term: 'Interaction Diagram', meaning: 'A UML behavioral diagram that shows how objects or actors exchange messages to complete a task or goal.' },
       { term: 'Communication Diagram', meaning: 'An interaction diagram that shows how objects communicate through messages, focusing on object relationships and connections.' },
       { term: 'Sequence Diagram', meaning: 'An interaction diagram that shows messages between objects ordered by time, using vertical lifelines.' },
@@ -3888,19 +3724,7 @@ ATMInterface      WithdrawalController       BankAccount
     </div>
   `,
   summary: {
-    topic: 'UML Sequence Diagrams',
-    subTopics: [
-      'What is a Sequence Diagram?',
-      'When to Use Sequence Diagrams?',
-      'Symbols and Notation (Objects, Lifelines, Actor, Entity, Boundary, Control)',
-      'Activation Bars',
-      'Message Arrows (Synchronous, Asynchronous, Return, Create, Destroy, Reflexive)',
-      'Comments',
-      'How to Draw a Sequence Diagram',
-      'UML Sequence Diagram Best Practices',
-      'Practice Activities',
-    ],
-    definitions: [
+    topic: 'UML Sequence Diagrams',    definitions: [
       { term: 'Sequence Diagram', meaning: 'A UML interaction diagram that shows how actors, objects, or system components exchange messages over time, with participants arranged horizontally and messages vertically.' },
       { term: 'Lifeline', meaning: 'A dashed vertical line below an object or actor box, showing the object\'s existence during the sequence of events.' },
       { term: 'Actor Lifeline', meaning: 'A lifeline with a stick-figure symbol, used when the diagram is owned by a use case.' },
