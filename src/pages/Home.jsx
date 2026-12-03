@@ -27,12 +27,12 @@ const courses = [
     name: 'Object Oriented Analysis and Design',
     desc: 'UML diagrams, use cases, design patterns, and system modeling techniques.',
   },
-  {
-    id: 'ict2162',
-    code: 'ICT2162',
-    name: 'Management Information Systems',
-    desc: 'Information systems in organizations, decision support, and IT management.',
-  },
+  // {
+  //   id: 'ict2162',
+  //   code: 'ICT2162',
+  //   name: 'Management Information Systems',
+  //   desc: 'Information systems in organizations, decision support, and IT management.',
+  // },
   // {
   //   id: 'tcs2112',
   //   code: 'TCS2112',
