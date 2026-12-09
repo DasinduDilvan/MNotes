@@ -2,12 +2,12 @@ import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 
 const courses = [
-  {
-    id: 'ict2113',
-    code: 'ICT2113',
-    name: 'Data Structures and Algorithms',
-    desc: 'Arrays, linked lists, trees, graphs, sorting, searching, and algorithm analysis.',
-  },
+  // {
+  //   id: 'ict2113',
+  //   code: 'ICT2113',
+  //   name: 'Data Structures and Algorithms',
+  //   desc: 'Arrays, linked lists, trees, graphs, sorting, searching, and algorithm analysis.',
+  // },
   {
     id: 'ict2122',
     code: 'ICT2122',
